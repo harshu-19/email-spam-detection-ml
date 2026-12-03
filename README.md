@@ -41,5 +41,9 @@ Dataset license: CC BY-NC-ND 4.0.
 Refer to the dataset license and attribution requirements.
 This project is intended for educational use.
 
+## Sample output 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/520697c9-c358-4be5-8492-95bb568678b8" />
+
+
 ## Author
 Harshitha P
